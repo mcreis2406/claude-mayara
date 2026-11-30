@@ -6,6 +6,7 @@
 - **Servfaz:** simulação guiada marcada para 26/11 ou 30/11; e-mail da Rhayza (cliente) sem resposta.
 - **Mills:** pendência de confirmar se a documentação pedida pela Caroline (RH) chegou; devolutiva formal ainda em aberto.
 - **RFPs:** volume alto em novembro; Central de RFPs é o processo oficial desde 16/11.
-- **Em aberto:** confirmar com a Mayara se `#cliente_jhsf` e `#projeto-ambientedemoarq` são clientes/projetos ativos dela.
+- **JHSF:** confirmado como cliente ativo (2026-11-30); oportunidade de Gupy Performance, aguardando decisão de escopo do TO-BE (metas isoladas x ciclo completo).
+- **Em aberto:** confirmar com a Mayara se `#projeto-ambientedemoarq` é projeto ativo dela.
 - **Em aberto:** PERFIL.md ainda sem metas do ciclo, PDI e avaliação — pedir quando a Mayara quiser registrar.
-- **Em aberto:** rotinas agendadas (leitura-do-dia, revisão-semanal) ainda não criadas — ver proposta no diário de hoje.
+- **GitHub:** repositório privado criado e sincronizado em github.com/mcreis2406/claude-mayara.
