@@ -7,6 +7,8 @@
 - Ponto de atenção já resolvido: dúvida sobre uma questão específica (aba Informações de Tecnologia)
   era na verdade responsabilidade de Produto, não de Arquitetura — confirmado com Pedro Camara.
 - Contatos: Talita Souza (solicitante comercial), Pedro Camara (responsável central de RFP).
+- Varredura do histórico do claude.ai (2026-11-30): nenhum chat específico de Brasilcap encontrado
+  — acompanhamento segue só por Slack/Salesforce.
 
 ## Pessoas do tema
 | Pessoa | Papel | Última conversa |
