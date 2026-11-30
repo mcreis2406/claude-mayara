@@ -3,7 +3,7 @@
 - **Segundo cérebro:** criado nesta conversa, com Git local + GitHub privado (github.com/mcreis2406/claude-mayara) sincronizados.
 - **Mercado Livre (Meli):** crítico — reunião com cliente em 02/12. Reunião interna de 27/11 já
   definiu escopo do piloto; faltam decisões do cliente (Bond x Gupy, check-in, data de início).
-- **Aura Minerals:** POC encerrada bem (27/11); datas da proposta comercial (Caio/Erica) e acesso
+- **Aura Minerals:** POC encerrada (27/11) e formalizada por e-mail com acessos desativados (30/11); datas da proposta comercial (Caio/Erica) e acesso
   do Ramon seguem "a definir". AS-1373 no Salesforce ainda "Solicitada" — conferir.
 - **Servfaz:** simulação guiada 26/11 ou 30/11; e-mail da Rhayza sem resposta; doc de escopo da
   base (19/11) ficou incompleto — conferir se foi corrigido. AS oficial é da Camila Teles.

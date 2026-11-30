@@ -1,19 +1,24 @@
-# JBS — estado (2026-10-28)
+# JBS — estado (2026-11-30, leitura do dia)
 
-- Pré-venda ativa: vídeo de demonstração comercial (apresentação ao cliente), construído com Alex
-  e Kleber (lado JBS), usando a ferramenta Bondy e a persona "Sônia" pra mostrar o fluxo de
-  recrutamento (R&S) nas plantas da JBS.
-- Roteiro cobre: entrada simples do candidato, Sônia como porta única do processo, redução de SLA,
-  aumento da base de candidatos (boca do funil) e processo único entre plantas (hoje cada planta
-  contrata de um jeito: papel, planilha, celular pessoal).
-- Checklist de aprovação (em aberto na reunião de 29/10): citar "transbordo" como "em breve"; citar
-  a Bondy; usar o número "2h a menos por vaga"; citar volume de 312 candidaturas; quem monta as
-  telas que faltam; aprovação final do texto.
-- Vaga do Itaú usada como referência de tela: aguardando confirmação do jurídico/Kleber se o nome
-  pode aparecer no vídeo.
-- Pendência de material: print de exemplo do perfil de candidato (cena 10, com CNH anexada como
-  tipo de documento) — a cargo da Arianne Mendes.
-- Prazos combinados em 29/10: envio ao marketing 12h; validação do discurso 18h30; vídeo pronto no
-  dia seguinte 11h; apresentação às 15h15.
+- **Conta já é cliente de R&S** e segue em acompanhamento no canal #projeto-jbs (Mariana Saggiorato
+  é quem fala com o cliente). Mayara não apareceu no canal hoje.
+- **30/11 — pendências da conta levantadas pela Mariana:**
+  - Renovação: aguardando retorno da Jaque (cliente) via Alex Alves.
+  - API de rastreio (melhoria pedida pela JBS e também pelo Boticário): Eduardo Bezerra vai
+    estimar o esforço e entregar análise até 07/12; só depois a squad decide se prioriza.
+  - Dúvidas do cliente sobre a API ainda abertas num doc — Mariana pediu apoio da Carol Fantinel.
+- **Histórico da pré-venda (out/2026):** vídeo de demonstração comercial com Alex e Kleber, usando
+  a Bondy e a persona "Sônia" para mostrar o fluxo de R&S nas plantas (entrada simples do
+  candidato, porta única, menos SLA, mais candidatos, processo único entre plantas). Detalhes e
+  checklist da época em [decisoes.md](decisoes.md).
 
-> Fonte: [chat] "Pauta da reunião JBS 29.10", 2026-10-28.
+## Pessoas do tema
+| Pessoa | Papel | Última conversa |
+|---|---|---|
+| Mariana Saggiorato | acompanha o cliente (renovação, API) | 2026-11-30 |
+| Graziela Hahn | Produto, priorização da API de rastreio | 2026-11-30 |
+| Alex Alves | comercial, renovação | 2026-11-30 |
+| Carol Fantinel | Produto, dúvidas do cliente sobre a API | 2026-11-30 |
+| Arianne Mendes | prints do vídeo de demo (out/2026) | 2026-10-29 |
+
+> Fonte: [slack] #projeto-jbs, 2026-11-30; [chat] "Pauta da reunião JBS 29.10", 2026-10-28.

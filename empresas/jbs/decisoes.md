@@ -1,5 +1,13 @@
 # JBS — decisões (mais nova no topo)
 
+### 2026-11-30 — API de rastreio: estimar esforço antes de priorizar
+A melhoria de API de rastreio (pedida pela JBS e pelo Boticário) não teve evolução; Eduardo Bezerra
+avalia o esforço e entrega análise até 07/12, e só então a squad decide se prioriza. Mariana
+Saggiorato alinha a expectativa com os dois clientes.
+Decidido por: Graziela Hahn (Produto).
+Por quê: sem estimativa de esforço não dá para decidir prioridade na squad.
+> Fonte: [slack] #projeto-jbs, 2026-11-30.
+
 ### 2026-10-28 — Usar o Hub de Propostas Comerciais da Bondy para as telas da Sônia
 Em vez de regravar, decidido usar o link do Hub de Propostas Comerciais da Bondy para todas as
 telas da Sônia (busca por raio, pré-entrevista, transbordo, carta oferta), trocando a foto pela
