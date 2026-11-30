@@ -22,14 +22,18 @@ claude.ai, fora do alcance do Slack/Salesforce já mapeados.
   passagem. Criou o tema **automacao-pulses-engajamento** (ferramenta interna da Mayara pra gerar
   base de demo de Engajamento).
 
-**Como aplicar:** as 5 empresas novas e o tema novo ainda não foram confirmados pela Mayara (regra:
-avisar quando empresa/tema novo é criado) — tratar como "proposto", não definitivo, até ela validar
-nome e relevância.
+- 3ª rodada: abri o chat "YEB" a fundo — não tinha nenhum cliente chamado "YEB" dentro, era só o
+  nome que a Mayara deu ao chat. Continha dois roteiros de demo de Gupy Treinamento distintos:
+  [[valenet]] (incompleto) e [[ieb]] (completo, com 2 perguntas em aberto no doc). Mayara confirmou
+  criar pasta pra ambos.
+
+**Como aplicar:** as 5 empresas da 2ª rodada, o tema novo e os 2 novos da 3ª rodada (ieb, valenet)
+já foram confirmados pela Mayara em 2026-11-30 — podem ser tratados como definitivos.
 
 **Em aberto:**
-- O chat "YEB" na verdade mistura três clientes distintos de Treinamento (YEB, Valenet, IEB) — não
-  foi processado a fundo; precisa a Mayara esclarecer antes de qualquer pasta nova para esses nomes.
 - `empresas/fast-shop` e `empresas/brasilcap` não tinham conversa específica/nova no claude.ai —
   confirmar se há material em outro lugar (Drive, e-mail) que valha a pena trazer.
+- `empresas/ieb`: o doc "Roteiro de demo — Gupy Treinamento | IEB" (Claude Docs) tem 2 perguntas
+  marcadas esperando decisão da Mayara — não abertas nesta varredura, conferir direto no doc.
 
 > Fonte: [chat] claude.ai/recents e claude.ai/projects, leitura de 2026-11-30 (navegador).

@@ -12,10 +12,10 @@
 - **JHSF:** oportunidade de Gupy Performance, aguardando decisão de escopo do TO-BE.
 - **CEI:** proposta de 200 licenças (CLT+PJ); kit pra diretoria pronto, falta revisão do Carlos.
 - **z house:** material de devolutiva de Performance pronto (30/10), pontos a validar com Produto.
-- **Varredura do claude.ai (2 rodadas, 30/11):** Fast Shop e Brasilcap conferidos (sem novidade/sem
-  chat). 5 empresas novas propostas (ainda sem confirmação da Mayara): jbs, unimed-alta-mogiana,
-  sebrae-pernambuco, leo-madeiras, alterdata. Tema novo: automacao-pulses-engajamento. Em aberto: o
-  chat "YEB" mistura 3 clientes de Treinamento (YEB/Valenet/IEB) — esclarecer antes de criar pasta.
+- **Varredura do claude.ai (3 rodadas, 30/11):** Fast Shop e Brasilcap conferidos (sem novidade/sem
+  chat). 7 empresas novas confirmadas pela Mayara: jbs, unimed-alta-mogiana, sebrae-pernambuco,
+  leo-madeiras, alterdata, ieb, valenet. Tema novo: automacao-pulses-engajamento. Em aberto: o doc
+  do roteiro de demo da IEB tem 2 perguntas esperando decisão da Mayara (conferir no Claude Docs).
 - **7 arquiteturas abertas no Salesforce:** Mercado Livre, CEI, JHSF, z house, Fast Shop, Aura
   Minerals, Brasilcap — 78,46h lançadas (conector MCP com erro de auth — usar o dashboard vercel).
 - **Agentes:** 7 criados (ver CLAUDE.md) + 5 rotinas agendadas ativas.

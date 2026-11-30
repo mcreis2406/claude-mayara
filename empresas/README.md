@@ -15,11 +15,15 @@
 - [sebrae-pernambuco](sebrae-pernambuco/estado.md) — material técnico Clima/Performance pós-reunião.
 - [leo-madeiras](leo-madeiras/estado.md) — qualificação comercial de Gupy Performance.
 - [alterdata](alterdata/estado.md) — expansão pra Performance/Onboarding (já ativa em R&S/Admissão).
+- [ieb](ieb/estado.md) — roteiro de demo de Gupy Treinamento, 2 perguntas em aberto no doc.
+- [valenet](valenet/estado.md) — roteiro de demo de Gupy Treinamento, ficou incompleto.
 
 `cei`, `z-house`, `fast-shop` e `brasilcap` vieram do dashboard de Arquitetura (Salesforce) em
 2026-11-30, numa checagem de "arquiteturas abertas" — não tinham sido mapeadas antes. `jbs` a
 `alterdata` vieram da varredura do histórico do claude.ai em 2026-11-30 — todas em fase de
-pré-venda/proposta, ainda sem AS mapeada no Salesforce (conferir com a Mayara).
+pré-venda/proposta, ainda sem AS mapeada no Salesforce (conferir com a Mayara). Confirmadas pela
+Mayara em 2026-11-30. `ieb` e `valenet` vieram do mesmo chat, mal nomeado "YEB" — esclarecido e
+confirmado pela Mayara em 2026-11-30.
 
 `#projeto-ambientedemoarq` (canal do Slack vazio) — confirmado pela Mayara em 2026-11-30 que **não**
 é um cliente/projeto ativo dela. Deixado de fora de propósito; não recriar sem pedido explícito.
