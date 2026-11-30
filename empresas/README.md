@@ -7,8 +7,7 @@
 - [jhsf](jhsf/estado.md) — oportunidade de Gupy Performance (gestão de metas/bônus); confirmado como
   cliente ativo pela Mayara em 2026-11-30, material encontrado no Drive (canal do Slack estava vazio).
 
-**Em aberto:** o canal `#projeto-ambientedemoarq` existe no Slack da Mayara mas estava vazio na
-leitura de 2026-11-30 — sem evidência de que seja projeto ativo dela. Não foi transformado em pasta
-ainda; confirmar com a Mayara antes de criar.
+`#projeto-ambientedemoarq` (canal do Slack vazio) — confirmado pela Mayara em 2026-11-30 que **não**
+é um cliente/projeto ativo dela. Deixado de fora de propósito; não recriar sem pedido explícito.
 
 Empresa nova que aparecer com atividade recorrente vira pasta aqui.
