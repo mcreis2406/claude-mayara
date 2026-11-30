@@ -1,12 +1,21 @@
 # Estado atual (2026-11-30)
 
 - **Segundo cérebro:** criado nesta conversa, com Git local + GitHub privado (github.com/mcreis2406/claude-mayara) sincronizados.
-- **Mercado Livre (Meli):** crítico — janela até o almoço com a Kira em 02/12; aguardando To-Be de Produto de 27/11.
-- **Aura Minerals:** POC encerrada bem no Slack (27/11), mas a AS-1373 no Salesforce ainda está "Solicitada"/sem atividade — conferir.
-- **Servfaz:** simulação guiada marcada para 26/11 ou 30/11; e-mail da Rhayza (cliente) sem resposta. AS oficial está sob Camila Teles, não a Mayara.
-- **Mills:** pendência de devolutiva (Slack); AS-1279 no Salesforce já aparece fechada — conferir se a pendência já foi resolvida.
-- **JHSF:** cliente ativo; oportunidade de Gupy Performance, aguardando decisão de escopo do TO-BE.
-- **7 arquiteturas abertas da Mayara no Salesforce** (2026-11-30): Mercado Livre, CEI, JHSF, z house, Fast Shop, Aura Minerals, Brasilcap — 78,46h lançadas. 4 delas (CEI, z house, Fast Shop, Brasilcap) viraram pasta nova em `empresas/`.
-- **Salesforce (conector MCP):** continua com erro de autenticação (INVALID_SCOPES) — usar o dashboard arquitetura-dashboard.vercel.app como alternativa (lê o Salesforce direto, sem passar pelo conector).
+- **Mercado Livre (Meli):** crítico — reunião com cliente em 02/12. Reunião interna de 27/11 já
+  definiu escopo do piloto; faltam decisões do cliente (Bond x Gupy, check-in, data de início).
+- **Aura Minerals:** POC encerrada bem (27/11); datas da proposta comercial (Caio/Erica) e acesso
+  do Ramon seguem "a definir". AS-1373 no Salesforce ainda "Solicitada" — conferir.
+- **Servfaz:** simulação guiada 26/11 ou 30/11; e-mail da Rhayza sem resposta; doc de escopo da
+  base (19/11) ficou incompleto — conferir se foi corrigido. AS oficial é da Camila Teles.
+- **Mills:** material de devolutiva corrigido em 06/11; não confirmado se chegou ao cliente que
+  cobrou em 16/11 — conferir.
+- **JHSF:** oportunidade de Gupy Performance, aguardando decisão de escopo do TO-BE.
+- **CEI:** proposta de 200 licenças (CLT+PJ); kit pra diretoria pronto, falta revisão do Carlos.
+- **z house:** material de devolutiva de Performance pronto (30/10), pontos a validar com Produto.
+- **Histórico do claude.ai:** 1ª varredura em 30/11 (ver diário), ~8 conversas processadas. Faltam
+  Fast Shop, Brasilcap e candidatos a empresa nova (JBS, Unimed Alta Mogiana, Sebrae-PE, Leo
+  Madeiras, IEB/Valenet) — próxima varredura.
+- **7 arquiteturas abertas no Salesforce:** Mercado Livre, CEI, JHSF, z house, Fast Shop, Aura
+  Minerals, Brasilcap — 78,46h lançadas (conector MCP com erro de auth — usar o dashboard vercel).
 - **Agentes:** 7 criados (ver CLAUDE.md) + 5 rotinas agendadas ativas.
-- **Em aberto:** PERFIL.md sem metas do ciclo/PDI/avaliação; `#projeto-ambientedemoarq` confirmado como não-ativo.
+- **Em aberto:** PERFIL.md sem metas do ciclo/PDI/avaliação; `#projeto-ambientedemoarq` não-ativo.
