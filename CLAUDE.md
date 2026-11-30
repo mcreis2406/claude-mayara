@@ -19,6 +19,19 @@ Heloísa Dantas, Arianne Mendes e Bruna Rohde, e apoia AEs/AMs em contas enterpr
 | Falar sobre uma pessoa específica | [pessoas/README.md](pessoas/README.md) |
 | Falar sobre um tema recorrente | [temas/README.md](temas/README.md) e [temas/_apelidos.md](temas/_apelidos.md) |
 | Falar sobre um cliente | [empresas/README.md](empresas/README.md) |
+| Afirmar regra de produto (R&S/ATS) | [temas/_referencia/regras-produto-ats.md](temas/_referencia/regras-produto-ats.md) (citar a origem e a data da linha) |
+
+## Agentes
+
+| Agente | O que faz |
+|---|---|
+| `respondedor-rfp` | Responde pergunta por pergunta de uma RFP, com fonte e status, reaproveitando `rfp/banco-de-respostas.md` |
+| `preparador-reuniao` | Antes de discovery/demo/AS-IS/checkpoint, resume em até 12 linhas o momento da conta, riscos e perguntas |
+| `registro-pos-reuniao` | Lê a transcrição de uma reunião e grava As-Is, dores, decisões e próximos passos em `empresas/<empresa>/` |
+| `analista-dados` | Números de R&S pelo Gupy Cubo/Superset; status de trial/POC em tabela por vaga |
+| `especialista-produto` | Responde "a Gupy faz X?" pela Central de Ajuda, #produto-escuta e #produto-release |
+| `historiador-slack` | "O que já foi falado sobre X?" — varre o Slack e resume em até 5 linhas |
+| `revisor-proposta` | Revisa To-Be/proposta/RFP antes do envio; devolve veredito e ajustes, sem alterar o original |
 
 ## Regras permanentes
 

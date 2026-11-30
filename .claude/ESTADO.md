@@ -9,3 +9,5 @@
 - **JHSF:** confirmado como cliente ativo (2026-11-30); oportunidade de Gupy Performance, aguardando decisão de escopo do TO-BE (metas isoladas x ciclo completo).
 - **Em aberto:** PERFIL.md ainda sem metas do ciclo, PDI e avaliação — pedir quando a Mayara quiser registrar.
 - **GitHub:** repositório privado criado e sincronizado em github.com/mcreis2406/claude-mayara.
+- **Agentes:** 7 agentes criados (respondedor-rfp, preparador-reuniao, registro-pos-reuniao, analista-dados, especialista-produto, historiador-slack, revisor-proposta) + 3 rotinas novas (briefing-reunioes, pessoas-do-dia, radar-das-minhas-empresas), além das 2 já existentes.
+- **Referência trazida da Carol (PM):** temas/_referencia/regras-produto-ats.md — regras de ATS/R&S não verificadas pela Mayara, reconferir antes de usar em proposta.
