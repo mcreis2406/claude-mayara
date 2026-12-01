@@ -1,5 +1,16 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-01 — POC vai incluir a tela de check-in; novo vídeo da recrutadora precisa mostrá-la
+Decidido por: não informado nesta conversa (Mayara só confirmou o resultado) — confirmar quem
+decidiu e em que reunião/conversa, pra completar o registro.
+Por quê: não informado nesta conversa — resolve a pendência de 27/11 ("incluir ou não a tela de
+check-in na POC", que tinha duas versões em aberto para o cliente decidir). Ao que parece a
+decisão já saiu a favor de incluir.
+Impacto: o vídeo "Meli · vídeo · POC recrutadora.mp4" (gravado até 30/11) ainda não tem essa tela
+— foi filmado antes dessa decisão. Uma nova gravação precisa incluir o check-in; o roteiro de
+narração já foi ajustado prevendo essa cena (ver [roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)).
+> Fonte: [verbal] Mayara Reis, 2026-12-01.
+
 ### 2026-11-27 — Escopo do piloto da POC: 1 CAD, 1 vaga, formulário único
 Decidido por: time de Produto (Carol Fantinel, Gabriela Mancini), na reunião interna de 27/11.
 Por quê: a POC cobre só 1 CAD, então não faz sentido ainda resolver a estrutura de vagas por
