@@ -9,7 +9,8 @@
 - **Versão Gupy do deck** (cor/tipografia oficiais, refeita seguindo a ordem do deck original após
   correção da Mayara — ver [regras/apresentacoes.md](../../regras/apresentacoes.md)):
   https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit
-  Falta o slide detalhado "Principais dores" (4 colunas); não renderizei pra conferir visualmente.
+  Já tem o slide "Principais dores" (4 colunas: Atração/Piso/Validação e contratação/Jornada
+  toda), 11 slides no total. Não renderizei pra conferir visualmente.
 - **Vídeos finais da POC** (Carol, 16h47: poc-pessoa-candidata-v6.mp4 e poc-recrutadora-v5.mp4),
   subidos no Drive da Mayara e linkados num slide do deck Gupy — não deu pra embutir tocando no
   slide porque "qualquer um com o link" foi recusado (parece política do workspace Gupy).
