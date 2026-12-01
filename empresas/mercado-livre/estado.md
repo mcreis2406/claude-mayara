@@ -3,9 +3,10 @@
 - **02/12:** alinhamento interno movido pra 10h30–11h; almoço com a Kira (diretora de recrutamento
   do Meli) ao meio-dia. Deck executivo: ~10 slides, rápido — mapeamento, 3–4 dores macro, ganhos,
   indicadores, próximos passos. A Mari pediu As-Is x To-Be dos indicadores da POC.
-- **Indicadores da POC (proposta da Dedila):** conversão hoje 1:41 (~2,5%) → sugerir 4–5% (interno
-  falou em 3–4,5%, sem benchmark); eficiência com case de alto volume como referência; SLA com
-  melhoria de ~20% (SLA final a confirmar).
+- **Deck ajustado (01/12):** slide "Consolidado de dores" preenchido (tabela dores→oportunidade→
+  valor) e indicadores com números do briefing oficial: conversão hoje 1,3–2,4% (41:1 a 78:1) →
+  proposta **3–4,5%** (sem benchmark); eficiência/SLA ainda "a medir"/"a definir". Ver
+  [decisoes.md](decisoes.md). Não renderizei o slide (sem Python aqui) — Mayara confere antes do almoço.
 - **Escopo da tela de check-in — em disputa:** Dedila alinhou com Robson/Irene login separado,
   relatórios e edição de dados; Gabi (Produto) diz que edição de dados custa +1,5 sprint e não cabe
   na POC de **13/01**; Carol + Gabi seguem a versão combinada: sem login separado, sem relatórios,

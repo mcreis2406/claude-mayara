@@ -1,5 +1,20 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-01 — Slide "Consolidado de dores" preenchido de verdade, não ocultado (supera a decisão abaixo)
+Decidido por: Mayara Reis.
+Por quê: ao revisar o deck executivo antes do almoço, preferiu transformar o esqueleto do slide
+("Dores -> problemas", "Oportunidades -> ganhos", "AS IS -> TO BE") em conteúdo real, em vez de
+seguir a decisão de 01/12 de ocultá-lo. Conteúdo usou a tabela oficial "Dores → oportunidades →
+valor que queremos gerar" do briefing da apresentação (Claude Doc), não dados inventados.
+Impacto: **supera** a entrada "Regras dos vídeos e do almoço com a Kira" (01/12) na parte que diz
+"slide 'consolidado de dores' vira oculto" — essa parte fica superada; o resto da entrada (regras
+de narração dos vídeos) continua valendo. Também adicionados, no slide de indicadores, os
+números hoje×hipótese do mesmo briefing (conversão 1,3–2,4% hoje → proposta 3–4,5%; eficiência e
+SLA ainda sem meta, "a medir"/"a definir"), todos marcados como hipótese a confirmar no almoço.
+> Fonte: [doc] "Briefing da apresentação da POC" (Claude Doc, tabelas "Dores → oportunidades" e
+> "Indicadores da POC: hoje x hipótese"), lido 2026-12-01; Google Slides do deck executivo,
+> editado 2026-12-01.
+
 ### 2026-12-01 — Check-in da POC sem login separado, sem relatórios e sem edição de dados (em disputa)
 Decidido por: Carol Fantinel com Gabriela Mancini (Produto), em #mercado-livre-prospect, 15h44.
 Por quê: edição de dados do candidato custaria no mínimo +1,5 sprint de back-end e não cabe na POC
@@ -14,7 +29,8 @@ Decidido por: Heloísa, Mayara e Ana Paula (reunião "Roteiro + apresentação")
 Por quê: material vai pra público executivo do cliente; só prometer o que a POC entrega.
 Impacto: narração diz "Mercado Livre" (nunca "Meli"); fluxo único e contínuo; validação de documento
 por IA (nunca "validado pela mesa"); só telas de produto; carta oferta entra no vídeo; deck foca em
-proposta de valor e só nas dores que a solução resolve; slide "consolidado de dores" vira oculto;
+proposta de valor e só nas dores que a solução resolve; ~~slide "consolidado de dores" vira
+oculto~~ — **superado em 2026-12-01**, ver entrada acima (slide preenchido, não ocultado);
 POC precisa de pelo menos uma tela mínima de dashboard. Conversas com a equipe de vídeo numa thread só.
 > Fonte: [meeting] "Mercado livre | Roteiro + apresentação" e "Mercado livre : Material complementar", 01/12.
 
