@@ -22,5 +22,8 @@ Assunto de trabalho apenas — nada pessoal.
 - [pedro-rabe.md](pedro-rabe.md) — Integrações para Clientes (deal Meli)
 - [gabriela-mancini.md](gabriela-mancini.md) — Produto, escopo e capacidade da POC (deal Meli)
 - [robson-ventura.md](robson-ventura.md) — Engenharia, tela de check-in (deal Meli)
+- [dedila-costa.md](dedila-costa.md) — Liderança do deal Meli (POC, indicadores, check-in)
+- [bruna-frias.md](bruna-frias.md) — Product Designer, Candidatura Inteligente/Vagas/Analytics (protótipos Meli)
+- [irene-ginani.md](irene-ginani.md) — Tech Manager R&S (check-in da POC Meli)
 
 Pessoa nova que aparece com frequência em 2 dias diferentes ou gera decisão vira perfil novo aqui.
