@@ -1,5 +1,23 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-01 — Check-in da POC sem login separado, sem relatórios e sem edição de dados (em disputa)
+Decidido por: Carol Fantinel com Gabriela Mancini (Produto), em #mercado-livre-prospect, 15h44.
+Por quê: edição de dados do candidato custaria no mínimo +1,5 sprint de back-end e não cabe na POC
+de 13/01; escopo a mais só depois de validar com o cliente.
+Impacto: contradiz o que a Dedila alinhou com Robson/Irene (login separado + relatórios) e o que a
+reunião das 11h tinha anotado (edição de nome, CPF, telefone e endereço). Helô e Mayara levantaram que
+check-in sem aprovar/reprovar quebra a experiência. Fechar com o cliente.
+> Fonte: [slack] #mercado-livre-prospect, 01/12 (Gabi 15h14, Carol 15h44, Dedila 15h46); [meeting] "Tela de check-in no protótipo Fluxo MELI", 01/12.
+
+### 2026-12-01 — Regras dos vídeos e do almoço com a Kira
+Decidido por: Heloísa, Mayara e Ana Paula (reunião "Roteiro + apresentação") e Mayara/Helô (reunião "Material complementar").
+Por quê: material vai pra público executivo do cliente; só prometer o que a POC entrega.
+Impacto: narração diz "Mercado Livre" (nunca "Meli"); fluxo único e contínuo; validação de documento
+por IA (nunca "validado pela mesa"); só telas de produto; carta oferta entra no vídeo; deck foca em
+proposta de valor e só nas dores que a solução resolve; slide "consolidado de dores" vira oculto;
+POC precisa de pelo menos uma tela mínima de dashboard. Conversas com a equipe de vídeo numa thread só.
+> Fonte: [meeting] "Mercado livre | Roteiro + apresentação" e "Mercado livre : Material complementar", 01/12.
+
 ### 2026-12-01 — Roteiro oficial dos 2 vídeos da POC (Heloísa/Produto), com check-in em aberto
 Decidido por: Heloísa Dantas (Produto), doc "Meli · POC · Roteiro dos vídeos (candidata e
 recrutadora) · 01/12", a partir do protótipo "POC do Meli · do anúncio ao envio de documentos"

@@ -1,30 +1,31 @@
-# Mercado Livre (Meli) — estado (2026-12-01, radar)
+# Mercado Livre (Meli) — estado (2026-12-01, leitura do dia)
 
-- **01/12:** roteiro final dos 2 vídeos da POC, com falas reescritas pra soar mais natural, no
-  [Claude Doc](https://claude.ai/artifact/2725SwBNtfjw5uHM6ThX5P) (+ [revisão](revisao-roteiro-2-videos-poc.md)).
-  Check-in (time do Robson) segue sem tela pronta — usando o fluxo ideal de referência por ora.
-- **01/12:** apresentação executiva reconstruída com dados reais (contexto, 4 grupos de dores,
-  cronograma e combinados da POC), a partir do deck "Experiência 3 cenários" (v5) e do deck de
-  comitê — [Slides](https://claude.ai/artifact/VtAqUZsE1Cd3MLZAxHxWZx).
-- **Prazos de 30/11 (Dedila):** feedbacks + roteiro ao Produto até 9h30 de 01/12; treino com a
-  Marina 12h. Engenharia criou o repo `meli-fde-backend`.
-- 02/12: reunião com o cliente (Adilson + almoço com a Kira). Pendências: número via Bond vs.
-  padrão Gupy Admissão; início em 04/01 (quase impossível, férias) ou 11/01, senão adia pro Q2.
-- Reunião interna de 27/11: To-Be apresentado (protótipo da Bruna); escopo da POC definido (1 CAD,
-  1 vaga, formulário único). Cronograma: dev em 04 ou 11/01 (~1 mês) → POC em fevereiro →
-  fechamento até fim do Q1 (Q2 se atrasar); check-in puxa devs de outras squads além de R&S/Admissão.
-- Risco comercial: oportunidade "fria" (contato do Adilson); fornecedor anterior rejeitado por
-  falha de QR code no piso; disputa interna no cliente com plataforma argentina.
+- **02/12:** alinhamento interno movido pra 10h30–11h; almoço com a Kira (diretora de recrutamento
+  do Meli) ao meio-dia. Deck executivo: ~10 slides, rápido — mapeamento, 3–4 dores macro, ganhos,
+  indicadores, próximos passos. A Mari pediu As-Is x To-Be dos indicadores da POC.
+- **Indicadores da POC (proposta da Dedila):** conversão hoje 1:41 (~2,5%) → sugerir 4–5% (interno
+  falou em 3–4,5%, sem benchmark); eficiência com case de alto volume como referência; SLA com
+  melhoria de ~20% (SLA final a confirmar).
+- **Escopo da tela de check-in — em disputa:** Dedila alinhou com Robson/Irene login separado,
+  relatórios e edição de dados; Gabi (Produto) diz que edição de dados custa +1,5 sprint e não cabe
+  na POC de **13/01**; Carol + Gabi seguem a versão combinada: sem login separado, sem relatórios,
+  sem edição. Helô/Mayara: check-in sem aprovar/reprovar quebra a experiência. Validar com o cliente.
+- **Vídeos da POC:** Carol postou os vídeos finais às 16h47; roteiro do vídeo 1 (candidata) V2
+  enviado pela Mayara pro grupo (14h57); check-in e recrutador aguardam versão final. Edu faz a
+  locução/edição. Etapas que surgiram hoje: ASO antes dos documentos, formulário complementar
+  (compliance, camiseta, banco), carta oferta via WhatsApp após fretado e background check.
+- **Dashboard da POC:** Dedila quer uma tela de dados no fim do vídeo do gestor, no modelo da
+  planilha "Success" do cliente; Mayara mandou o doc "Compilado para simulação" à Carol (14h19).
+- **Abertos:** quem valida documentos (IA, mesa Gupy ou Meli); reunião com o Lucas (cliente, piso/
+  fretado) pendente; Bond x Botmaker pós-POC; testes entre Natal e Ano-Novo; conversas paralelas.
 
 ## Pessoas do tema
 | Pessoa | Papel | Última conversa |
 |---|---|---|
-| Carol Fantinel | Produto, To-Be, proposta de raio em km por CAD | 2026-11-27 |
-| Heloísa Dantas | prioridades de negócio (piso, documentos, roteirização); protótipos | 2026-11-30 |
-| Gabriela Mancini (Gabi) | Produto, estimativas e capacidade | 2026-11-27 |
-| Dedila | liderança, cronograma reverso p/ fechar no Q1; prazos do vídeo | 2026-11-30 |
-| Adilson | leva o material ao cliente em 02/12 | 2026-11-27 |
-| Robson | viabilidade técnica da tela de check-in | 2026-11-27 |
+| Heloísa Dantas | roteiros, ajustes de check-in e carta oferta | 2026-12-01 |
+| Dedila Costa | liderança do deal, indicadores, escopo de check-in | 2026-12-01 |
+| Carol Fantinel | Produto, vídeos finais da POC | 2026-12-01 |
+| Gabriela Mancini (Gabi) | Produto, capacidade e escopo da POC | 2026-12-01 |
+| Robson Ventura | engenharia da tela de check-in (com Irene Ginani) | 2026-12-01 |
 
-> Fonte: [chat] "Resumo de reunião Meli" (27/11); [slack] #mercado-livre-prospect e DM do deal
-> (gupy.slack.com/archives/C0CJX0T7N79/p1796081537434779), 30/11; [doc] roteiro de Heloísa, 01/12.
+> Fonte: [slack] #mercado-livre-prospect e grupo do deal, 01/12; [meeting] 4 atas de 01/12 (roteiro, escopo, material, check-in).
