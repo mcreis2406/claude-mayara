@@ -13,7 +13,8 @@
 - **Indicadores com benchmark real** (não mais hipótese sem base): conversão meta **1,8–2,5%**
   (6 clientes log. Gupy ficam entre 0,47% e 2,93%, nenhum chega a 3%); SLA meta **15–17 dias**
   (1 cliente descartado como benchmark — vaga majoritariamente interna/"unlisted", não comparável);
-  eficiência segue sem benchmark em nenhum cliente. Nomes dos clientes só no chat, não aqui. Ver
+  eficiência segue sem benchmark em nenhum cliente. **Mayara decidiu citar os nomes dos clientes no
+  slide** (Simpar, Fortbras, Grupo Soma, Casas Bahia, Renner, Grupo RD) — já atualizado. Ver
   [decisoes.md](decisoes.md).
 - **Vídeos finais da POC** (Carol, 16h47: poc-pessoa-candidata-v6.mp4 e poc-recrutadora-v5.mp4),
   subidos no Drive da Mayara, mostrados em mockup de celular/laptop com botão de play — não deu pra

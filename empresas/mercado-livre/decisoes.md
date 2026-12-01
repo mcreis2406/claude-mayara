@@ -8,8 +8,10 @@ Impacto: 6 clientes comparáveis no Gupy Cubo (ano-calendário 2026) têm conver
 2,93% — **nenhum chega a 3%**. Nova meta defensável: **1,8%–2,5%**. SLA: 15–17 dias nos clientes
 sem distorção (1 cliente descartado como benchmark — 61% das vagas dele são "unlisted"/realocação
 interna, não funil aberto como o do Meli, o que derruba artificialmente a média para 2,6 dias).
-Eficiência: nenhum cliente tem essa métrica no Cubo — segue "a medir na POC". Nomes dos 6 clientes
-e números individuais não registrados aqui (dado de outro cliente) — estão só no chat com a Mayara.
+Eficiência: nenhum cliente tem essa métrica no Cubo — segue "a medir na POC". Mayara decidiu citar
+os nomes dos clientes no slide (em vez de anonimizar): Simpar (conversão 2,93%; SLA 2,6 dias,
+excluído como benchmark), Fortbras (1,93%; 17d), Grupo Soma (1,14%; 16d), Casas Bahia (0,72%; 12d),
+Renner (0,55%; 39d), Grupo RD (0,47%; 15d).
 > Fonte: [dado] Gupy Cubo, consulta ad-hoc 01/12/2026, `view_ta_applications_candidates` e
 > `view_ta_jobs`, 6 clientes de operação logística de alto volume.
 
