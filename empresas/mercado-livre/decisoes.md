@@ -1,18 +1,27 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
-### 2026-12-01 — POC vai incluir a tela de check-in; novo vídeo da recrutadora precisa mostrá-la
-Decidido por: não informado nesta conversa (Mayara só confirmou o resultado) — confirmar quem
-decidiu e em que reunião/conversa, pra completar o registro.
-Por quê: não informado nesta conversa — resolve a pendência de 27/11 ("incluir ou não a tela de
-check-in na POC", que tinha duas versões em aberto para o cliente decidir). Ao que parece a
-decisão já saiu a favor de incluir.
-Impacto: o vídeo "Meli · vídeo · POC recrutadora.mp4" (gravado até 30/11) ainda não tem essa tela
-— foi filmado antes dessa decisão. Achada a tela de referência no vídeo "Meli · vídeo ·
-recrutadora (ideal).mp4" (embutido no slide 4 da apresentação de contexto): tela "Entrevistas
-desta vaga" com o botão "Iniciar envio de documentos" na marcação de presença — é do fluxo ideal,
-não da POC, então os números (volume de candidatos) não valem pra POC. Roteiro de narração
-ajustado com essa referência (ver [roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)).
-> Fonte: [verbal] Mayara Reis, 2026-12-01.
+### 2026-12-01 — Roteiro oficial dos 2 vídeos da POC (Heloísa/Produto), com check-in em aberto
+Decidido por: Heloísa Dantas (Produto), doc "Meli · POC · Roteiro dos vídeos (candidata e
+recrutadora) · 01/12", a partir do protótipo "POC do Meli · do anúncio ao envio de documentos"
+(Produto, 30/11).
+Por quê: formaliza os 2 vídeos da POC (jornada da candidata e jornada da recrutadora, ~75s cada)
+cena a cena, com regras de texto (frases curtas, sem a palavra "admissão" pra candidata, nada
+"a validar" como promessa).
+Impacto: substitui o roteiro único que eu tinha montado (ver
+[revisao-roteiro-2-videos-poc.md](revisao-roteiro-2-videos-poc.md) pela revisão cruzada com os
+3 vídeos de protótipo). Documento é de Heloísa — sem permissão de edição; ajustes vão como
+feedback, não direto no doc.
+> Fonte: [doc] "Meli · POC · Roteiro dos vídeos (candidata e recrutadora) · 01/12", lido 2026-12-01.
+
+### 2026-11-30 — Tela de check-in vai ser construída (time do Robson), mas ainda não existe pronta
+Decidido por: reunião de 30/11 (conforme registrado no roteiro de Heloísa) — o time do Robson fica
+responsável pela tela de check-in.
+Por quê: o protótipo de 30/11 só marca presença por tag na triagem (sem tela própria); a POC
+precisa de uma tela dedicada de check-in.
+Impacto: a cena 5 do vídeo da recrutadora fica em aberto até a tela existir — usar como melhor
+referência disponível a tela do vídeo do fluxo ideal (slide 4: "Entrevistas desta vaga", botão
+"Iniciar envio de documentos"), mas sem confirmar que é igual à que o Robson vai entregar.
+> Fonte: [doc] roteiro de Heloísa, seção "Melhorias para Produto antes de gravar", lido 2026-12-01.
 
 ### 2026-11-27 — Escopo do piloto da POC: 1 CAD, 1 vaga, formulário único
 Decidido por: time de Produto (Carol Fantinel, Gabriela Mancini), na reunião interna de 27/11.

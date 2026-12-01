@@ -1,5 +1,10 @@
 # Mercado Livre — roteiro de narração: "um dia da recrutadora" (POC)
 
+> **SUPERADA em 01/12.** Produto (Heloísa Dantas) formalizou o roteiro oficial dos 2 vídeos da
+> POC (candidata + recrutadora), cena a cena, a partir do protótipo real. Ver
+> [revisao-roteiro-2-videos-poc.md](revisao-roteiro-2-videos-poc.md) — este arquivo fica só de
+> histórico do rascunho inicial.
+
 - Base: vídeo [`Meli · vídeo · POC recrutadora.mp4`](https://drive.google.com/file/d/1vVeAxeFBJYaXEuNxO_SF8plpHDPfv6qb/view) (1:37,
   gravado até 30/11) + apresentação de contexto "Mercado Livre: a experiência que propomos"
   (slides lidos em 01/12).
