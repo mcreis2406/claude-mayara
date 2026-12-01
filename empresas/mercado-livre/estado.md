@@ -3,13 +3,14 @@
 - **01/12:** roteiro final dos 2 vídeos da POC, com falas reescritas pra soar mais natural, no
   [Claude Doc](https://claude.ai/artifact/2725SwBNtfjw5uHM6ThX5P) (+ [revisão](revisao-roteiro-2-videos-poc.md)).
   Check-in (time do Robson) segue sem tela pronta — usando o fluxo ideal de referência por ora.
+- **01/12:** apresentação executiva (jornada + dores) robustecida — 3 dores com causa, evidência
+  e impacto, no [Slides](https://claude.ai/artifact/VtAqUZsE1Cd3MLZAxHxWZx).
 - **Prazos de 30/11 (Dedila):** feedbacks + roteiro ao Produto até 9h30 de 01/12; treino com a
   Marina 12h. Engenharia criou o repo `meli-fde-backend`.
-- Alto risco/alta prioridade: reunião com o cliente (Adilson + almoço com a Kira) em 02/12.
+- 02/12: reunião com o cliente (Adilson + almoço com a Kira). Pendências: número via Bond vs.
+  padrão Gupy Admissão; início em 04/01 (quase impossível, férias) ou 11/01, senão adia pro Q2.
 - Reunião interna de 27/11: To-Be apresentado (protótipo da Bruna); escopo da POC definido (1 CAD,
   1 vaga, formulário único).
-- Pendências pro cliente em 02/12: número via Bond (parceiro) vs. padrão Gupy Admissão; início em
-  04/01 (quase impossível, férias) ou 11/01, senão adia pro Q2.
 - Cronograma: dev a partir de 04 ou 11/01 (~1 mês) → POC em fevereiro → fechamento até fim do Q1
   (ou Q2 se atrasar). Custo: POC com check-in puxa devs de outras squads além de R&S/Admissão.
 - Risco comercial: oportunidade "fria" (contato do Adilson); fornecedor anterior rejeitado por
