@@ -1,5 +1,14 @@
 # JBS — decisões (mais nova no topo)
 
+### 2026-11-30 — Templates segmentados por EO: entrega combinada com o cliente para 04/12
+Já combinado com a JBS entregar em 04/12 os templates separados por EO (estrutura organizacional);
+Mariana Saggiorato perguntou ao Pedro Rabe se há algum impeditivo para cumprir a data (sem resposta
+até a leitura).
+Decidido por: combinado com o cliente (quem combinou não aparece na mensagem).
+Por quê: não informado na mensagem.
+> Fonte: [slack] #projeto-jbs, 2026-11-30 —
+> https://gupy.slack.com/archives/C083F4VT7MY/p1796060440775839
+
 ### 2026-11-30 — API de rastreio: estimar esforço antes de priorizar
 A melhoria de API de rastreio (pedida pela JBS e pelo Boticário) não teve evolução; Eduardo Bezerra
 avalia o esforço e entrega análise até 07/12, e só então a squad decide se prioriza. Mariana

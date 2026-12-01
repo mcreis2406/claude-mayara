@@ -1,10 +1,11 @@
-# Mercado Livre (Meli) — estado (2026-12-01)
+# Mercado Livre (Meli) — estado (2026-12-01, radar)
 
-- **01/12:** decidido incluir a tela de check-in na POC (fecha a pendência do cliente escolher).
-  Vídeo "POC recrutadora" não mostra essa tela, mas o vídeo do fluxo ideal (slide 4) mostra — usado
-  de referência no [roteiro-vídeo](roteiro-video-poc-recrutadora.md); falta confirmar c/ Produto.
-- Prospecção de alto risco/alta prioridade: reunião com o cliente (Adilson + almoço com a Kira)
-  em 02/12. Cliente ainda não viu nada; dúvidas enviadas ficaram sem resposta (Black Friday).
+- **01/12:** decidido incluir a tela de check-in na POC; referência no vídeo do fluxo ideal
+  (slide 4), ver [roteiro-vídeo](roteiro-video-poc-recrutadora.md); falta confirmar c/ Produto.
+- **Prazos de 01/12 (Dedila, 30/11 à noite):** feedbacks + roteiro ao Produto até 9h30 para gerarem
+  o vídeo; treino com a Marina às 12h (único horário antes do almoço de quarta). Helô compartilhou
+  os 2 protótipos HTML (POC e cenário ideal). Engenharia criou o repositório `meli-fde-backend` (30/11).
+- Alto risco/alta prioridade: reunião com o cliente (Adilson + almoço com a Kira) em 02/12.
 - Reunião interna de 27/11: To-Be apresentado (protótipo da Bruna); escopo da POC definido (1 CAD,
   1 vaga, formulário único).
 - Pendências pro cliente em 02/12: número via Bond (parceiro) vs. padrão Gupy Admissão; início em
@@ -20,11 +21,10 @@
 | Pessoa | Papel | Última conversa |
 |---|---|---|
 | Carol Fantinel | Produto, To-Be, proposta de raio em km por CAD | 2026-11-27 |
-| Heloísa Dantas | prioridades de negócio (piso, documentos, roteirização) | 2026-11-27 |
+| Heloísa Dantas | prioridades de negócio (piso, documentos, roteirização); protótipos | 2026-11-30 |
 | Gabriela Mancini (Gabi) | Produto, estimativas e capacidade | 2026-11-27 |
-| Dedila | liderança, cronograma reverso p/ fechar no Q1 | 2026-11-27 |
+| Dedila | liderança, cronograma reverso p/ fechar no Q1; prazos do vídeo | 2026-11-30 |
 | Adilson | leva o material ao cliente em 02/12 | 2026-11-27 |
 | Robson | viabilidade técnica da tela de check-in | 2026-11-27 |
 
-> Fonte: [chat] "Resumo de reunião Meli" (27/11), lido 30/11; [slack] #mercado-livre-prospect,
-> 30/11; [verbal] Mayara, 01/12 (decisão do check-in).
+> Fonte: [chat] "Resumo de reunião Meli" (27/11), lido 30/11; [slack] #mercado-livre-prospect e DM em grupo do deal (https://gupy.slack.com/archives/C0CJX0T7N79/p1796081537434779), 30/11; [verbal] Mayara, 01/12 (decisão do check-in).
