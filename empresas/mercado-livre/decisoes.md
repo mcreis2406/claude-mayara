@@ -7,8 +7,11 @@ Por quê: não informado nesta conversa — resolve a pendência de 27/11 ("incl
 check-in na POC", que tinha duas versões em aberto para o cliente decidir). Ao que parece a
 decisão já saiu a favor de incluir.
 Impacto: o vídeo "Meli · vídeo · POC recrutadora.mp4" (gravado até 30/11) ainda não tem essa tela
-— foi filmado antes dessa decisão. Uma nova gravação precisa incluir o check-in; o roteiro de
-narração já foi ajustado prevendo essa cena (ver [roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)).
+— foi filmado antes dessa decisão. Achada a tela de referência no vídeo "Meli · vídeo ·
+recrutadora (ideal).mp4" (embutido no slide 4 da apresentação de contexto): tela "Entrevistas
+desta vaga" com o botão "Iniciar envio de documentos" na marcação de presença — é do fluxo ideal,
+não da POC, então os números (volume de candidatos) não valem pra POC. Roteiro de narração
+ajustado com essa referência (ver [roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)).
 > Fonte: [verbal] Mayara Reis, 2026-12-01.
 
 ### 2026-11-27 — Escopo do piloto da POC: 1 CAD, 1 vaga, formulário único

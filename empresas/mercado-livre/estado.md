@@ -1,8 +1,8 @@
 # Mercado Livre (Meli) — estado (2026-12-01)
 
-- **01/12:** decidido incluir a tela de check-in na POC (fecha a pendência que era do cliente
-  escolher). Vídeo "POC recrutadora" (até 30/11) ainda não mostra essa tela — roteiro ajustado
-  com cena placeholder, ver [roteiro-vídeo](roteiro-video-poc-recrutadora.md); falta a tela real.
+- **01/12:** decidido incluir a tela de check-in na POC (fecha a pendência do cliente escolher).
+  Vídeo "POC recrutadora" não mostra essa tela, mas o vídeo do fluxo ideal (slide 4) mostra — usado
+  de referência no [roteiro-vídeo](roteiro-video-poc-recrutadora.md); falta confirmar c/ Produto.
 - Prospecção de alto risco/alta prioridade: reunião com o cliente (Adilson + almoço com a Kira)
   em 02/12. Cliente ainda não viu nada; dúvidas enviadas ficaram sem resposta (Black Friday).
 - Reunião interna de 27/11: To-Be apresentado (protótipo da Bruna); escopo da POC definido (1 CAD,

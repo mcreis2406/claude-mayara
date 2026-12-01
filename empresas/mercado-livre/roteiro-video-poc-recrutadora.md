@@ -6,10 +6,12 @@
 - Foco pedido pela Mayara: a experiência da recrutadora no dia a dia e os ganhos dela ao usar a
   solução — deixar claro que é uma versão de teste (POC), não o fluxo ideal completo.
 - Atualização de 01/12: ficou decidido incluir a tela de check-in no fluxo (ver
-  [decisoes.md](decisoes.md)). O vídeo gravado até 30/11 ainda **não mostra** essa tela — a Cena 5
-  abaixo é um texto-placeholder, escrito a partir do nome da etapa ("Check-in em piso") que já
-  aparece como aba no funil, mas sem a tela ter sido vista. Ajustar a narração dessa cena assim
-  que a gravação nova (ou um prints/mock da tela) estiver pronta.
+  [decisoes.md](decisoes.md)). O vídeo da POC (gravado até 30/11) ainda não mostra essa tela, mas
+  o vídeo [`Meli · vídeo · recrutadora (ideal).mp4`](https://drive.google.com/file/d/1f9YTyiv0LI3GCfV28gN3SVt264zLQdfL/preview)
+  (1:18, embutido no slide 4 da apresentação de contexto) mostra a tela de check-in do fluxo
+  ideal. A Cena 5 abaixo já foi reescrita a partir dela — como é o fluxo ideal e não a POC, pode
+  ter campos/numeros (ex.: "Enviado para 3.240 pessoas") que não existem na versão de teste; ajustar
+  se o print real da POC for diferente.
 
 ## Cenas
 
@@ -37,12 +39,24 @@ Tela: aba "Agendamento de entrevistas", com marcação rápida de Compareceu/Fal
 > parceira de agendamento do Meli. A agenda enche pelas próprias pessoas candidatas, sem ela
 > precisar ligar pra ninguém."
 
-**5. Check-in no dia (~0:48–1:00) — PLACEHOLDER, confirmar com a tela real**
-Tela: a construir — aba/tela "Check-in em piso".
-> "No dia da entrevista, quando a pessoa chega na unidade, ela confirma o check-in aqui. É aqui
-> que a recrutadora vê, em tempo real, quem já chegou pra ser atendido."
+**5. Check-in no dia (~0:48–1:05)**
+Tela: "Triagem › Entrevistas desta vaga" — "Pessoas convidadas" (enviado para 3.240 pessoas ·
+1.986 agendaram · 1.254 aguardando), filtro por Situação/Dia/Horário/Presença/Envio de
+documentos. Linha de quem chegou mostra o botão **"Iniciar envio de documentos"** (e "Reprovar"
+como alternativa) no lugar de Compareceu/Faltou.
+> "No dia da entrevista, quando a pessoa chega na unidade, a recrutadora marca o check-in aqui
+> mesmo. E o próximo passo já começa sozinho: um clique em 'Iniciar envio de documentos' e a
+> etapa seguinte do processo já está rodando — sem ela precisar abrir outra tela."
 
-**6. Presença e histórico (~1:00–1:20)**
+**5B. O que a pessoa candidata vê (~1:05–1:18)**
+Tela: WhatsApp da candidata (conta comercial "Mercado Livre"), mensagem automática: *"Olá, Ana
+Souza! Você chegou na etapa de envio de documentos da vaga de Auxiliar Logístico no Mercado
+Livre. Envie seus documentos para a validação até 15/12/2026. O processo é 100% online, rápido e
+seguro."* com botão "Enviar documentos".
+> "Do outro lado, a pessoa candidata já recebe a mensagem no WhatsApp, no mesmo instante em que a
+> recrutadora confirma o check-in. Pra ela, o processo continua sem precisar voltar outro dia."
+
+**6. Presença e histórico (~1:18–1:30)**
 Tela: "Entrevistas desta vaga" — filtro por Dia/Horário/Presença, status "Presença confirmada",
 ficha da pessoa candidata e registro automático (ex.: *"Bondy registrou que [nome] confirmou
 presença no lembrete do WhatsApp"*).
@@ -50,14 +64,14 @@ presença no lembrete do WhatsApp"*).
 > de entrevistas, com filtro por dia, horário e presença — sem precisar perguntar pra ninguém se a
 > pessoa confirmou."
 
-**7. Documentos validados (~1:20–1:32)**
+**7. Documentos validados (~1:30–1:42)**
 Tela: ficha de documentos (RG/CNH, CPF, comprovante de residência, exame de aptidão física, foto
 3×4), cada um com status de validação.
 > "Os documentos chegam pelo celular da pessoa candidata e são conferidos pela IA e pela mesa de
 > validação. Ela já vê, documento por documento, o que foi aprovado e o que precisa ser
 > reenviado — sem abrir e-mail, sem pasta."
 
-**8. Fechamento (~1:32–1:40)**
+**8. Fechamento (~1:42–1:50)**
 Tela livre / tela cheia do painel da vaga.
 > "No fim do dia, ela não abriu uma planilha. Triagem, agenda, check-in e documentos ficaram na
 > mesma tela — e o que sobrou foi tempo pra cuidar de quem está pronto pra ser contratado. Essa é
@@ -65,10 +79,13 @@ Tela livre / tela cheia do painel da vaga.
 > do Mercado Livre."
 
 ## Em aberto
-- Cena 5 precisa da tela real de check-in (print, mock ou nova gravação) pra narração deixar de
-  ser placeholder.
+- Cenas 5 e 5B usam a tela do vídeo do **fluxo ideal** (slide 4), não da POC — confirmar com
+  Produto se a tela de check-in da POC vai ficar igual a essa ou mais simples, e ajustar números
+  (3.240 pessoas etc.) e nomes pro contexto real da POC (1 CAD, 1 vaga).
 - Confirmar se os nomes fictícios da base de demo (Ana Souza, Fernanda Lopes etc.) podem aparecer
   no vídeo ou se é melhor generalizar ("a pessoa candidata").
-- Ordem exata das cenas no corte final do vídeo pode não bater 1:1 com a ordem aqui (a leitura
-  do vídeo foi por amostragem de pontos da linha do tempo, não frame a frame) — ajustar o tempo de
-  cada cena pelo corte real.
+- Ordem exata das cenas no corte final de cada vídeo pode não bater 1:1 com a ordem aqui (a
+  leitura dos vídeos foi por amostragem de pontos da linha do tempo, não frame a frame) — ajustar
+  o tempo de cada cena pelo corte real.
+- Duração total do roteiro passou de ~1:40 pra ~1:50 com a cena extra (5B); cortar essa cena se
+  precisar manter o vídeo mais curto.
