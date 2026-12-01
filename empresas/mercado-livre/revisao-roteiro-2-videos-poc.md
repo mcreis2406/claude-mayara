@@ -50,6 +50,8 @@ escopo do vídeo 1 (jornada termina em "envio de documentos concluído"); vale p
 Heloísa/Produto se entra ou fica de fora.
 
 ## Próximo passo
-Mandar esses pontos pra Heloísa (ou levar pra reunião, se ainda não resolveram no 30/11) antes de
-gravar a narração em cima do roteiro dela. O roteiro único que eu tinha montado antes
-([roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)) está superado por este.
+Texto de narração pronto para gravar em
+[roteiro-2-videos-poc.md](roteiro-2-videos-poc.md) (os 2 vídeos, cena a cena, com a cena 5 já
+ajustada). Mandar os pontos em aberto pra Heloísa antes de gravar. O roteiro único que eu tinha
+montado antes ([roteiro-video-poc-recrutadora.md](roteiro-video-poc-recrutadora.md)) está
+superado por este.
