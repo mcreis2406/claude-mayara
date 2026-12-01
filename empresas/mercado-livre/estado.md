@@ -3,17 +3,21 @@
 - **02/12:** alinhamento interno movido pra 10h30–11h; almoço com a Kira (diretora de recrutamento
   do Meli) ao meio-dia. Deck executivo: ~10 slides, rápido — mapeamento, 3–4 dores macro, ganhos,
   indicadores, próximos passos. A Mari pediu As-Is x To-Be dos indicadores da POC.
-- **Deck ajustado (01/12):** slide "Consolidado de dores" preenchido (tabela dores→oportunidade→
-  valor) e indicadores com números do briefing oficial: conversão hoje 1,3–2,4% → proposta
-  **3–4,5%** (sem benchmark); eficiência/SLA "a medir"/"a definir". Ver [decisoes.md](decisoes.md).
-- **Versão Gupy do deck** (cor/tipografia oficiais, refeita seguindo a ordem do deck original após
-  correção da Mayara — ver [regras/apresentacoes.md](../../regras/apresentacoes.md)):
+- **Deck executivo — versão Gupy** (11 slides, refeita no visual/estrutura do deck de referência
+  "Almoço Meli 02 12" que a Mayara mandou, não mais na minha estrutura inventada — ver
+  [regras/apresentacoes.md](../../regras/apresentacoes.md)):
   https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit
-  Já tem o slide "Principais dores" (4 colunas: Atração/Piso/Validação e contratação/Jornada
-  toda), 11 slides no total. Não renderizei pra conferir visualmente.
+  Ordem: capa → dores (01) → principais dores (4 colunas) → clareza das dores (stats) → dores→
+  oportunidade (tabela) → **benchmark Gupy (novo)** → como ajudamos (02) → vídeos da POC → cronograma
+  (Gantt) → combinados+indicadores+investimento R$400mil → encerramento. Não renderizei pra conferir.
+- **Indicadores com benchmark real** (não mais hipótese sem base): conversão meta **1,8–2,5%**
+  (6 clientes log. Gupy ficam entre 0,47% e 2,93%, nenhum chega a 3%); SLA meta **15–17 dias**
+  (1 cliente descartado como benchmark — vaga majoritariamente interna/"unlisted", não comparável);
+  eficiência segue sem benchmark em nenhum cliente. Nomes dos clientes só no chat, não aqui. Ver
+  [decisoes.md](decisoes.md).
 - **Vídeos finais da POC** (Carol, 16h47: poc-pessoa-candidata-v6.mp4 e poc-recrutadora-v5.mp4),
-  subidos no Drive da Mayara e linkados num slide do deck Gupy — não deu pra embutir tocando no
-  slide porque "qualquer um com o link" foi recusado (parece política do workspace Gupy).
+  subidos no Drive da Mayara, mostrados em mockup de celular/laptop com botão de play — não deu pra
+  tocar embutido porque "qualquer um com o link" foi recusado (parece política do workspace Gupy).
 - **Escopo da tela de check-in — em disputa:** Dedila alinhou com Robson/Irene login separado,
   relatórios e edição de dados; Gabi (Produto) diz que edição de dados custa +1,5 sprint e não cabe
   na POC de **13/01**; Carol + Gabi seguem a versão combinada: sem login separado, sem relatórios,

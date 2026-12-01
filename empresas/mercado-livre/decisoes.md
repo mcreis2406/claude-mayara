@@ -1,5 +1,18 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-01 — Meta de conversão e SLA ajustadas com benchmark real de clientes Gupy (supera a proposta de 3–4,5% sem benchmark)
+Decidido por: análise do `analista-dados` a pedido da Mayara, pendente ela confirmar.
+Por quê: a proposta anterior (conversão 3–4,5%) era hipótese interna sem benchmark — Mayara pediu
+comparação real com clientes Gupy de operação logística/alto volume antes do almoço.
+Impacto: 6 clientes comparáveis no Gupy Cubo (ano-calendário 2026) têm conversão entre 0,47% e
+2,93% — **nenhum chega a 3%**. Nova meta defensável: **1,8%–2,5%**. SLA: 15–17 dias nos clientes
+sem distorção (1 cliente descartado como benchmark — 61% das vagas dele são "unlisted"/realocação
+interna, não funil aberto como o do Meli, o que derruba artificialmente a média para 2,6 dias).
+Eficiência: nenhum cliente tem essa métrica no Cubo — segue "a medir na POC". Nomes dos 6 clientes
+e números individuais não registrados aqui (dado de outro cliente) — estão só no chat com a Mayara.
+> Fonte: [dado] Gupy Cubo, consulta ad-hoc 01/12/2026, `view_ta_applications_candidates` e
+> `view_ta_jobs`, 6 clientes de operação logística de alto volume.
+
 ### 2026-12-01 — Slide "Consolidado de dores" preenchido de verdade, não ocultado (supera a decisão abaixo)
 Decidido por: Mayara Reis.
 Por quê: ao revisar o deck executivo antes do almoço, preferiu transformar o esqueleto do slide
