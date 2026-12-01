@@ -14,8 +14,7 @@
   enviado pela Mayara pro grupo (14h57); check-in e recrutador aguardam versão final. Edu faz a
   locução/edição. Etapas que surgiram hoje: ASO antes dos documentos, formulário complementar
   (compliance, camiseta, banco), carta oferta via WhatsApp após fretado e background check.
-- **Dashboard da POC:** Dedila quer uma tela de dados no fim do vídeo do gestor, no modelo da
-  planilha "Success" do cliente; Mayara mandou o doc "Compilado para simulação" à Carol (14h19).
+- **Dashboard da POC:** tela de dados no fim do vídeo do gestor, modelo da planilha "Success" (Dedila).
 - **Abertos:** quem valida documentos (IA, mesa Gupy ou Meli); reunião com o Lucas (cliente, piso/
   fretado) pendente; Bond x Botmaker pós-POC; testes entre Natal e Ano-Novo; conversas paralelas.
 
