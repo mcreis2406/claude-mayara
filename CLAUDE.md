@@ -20,6 +20,7 @@ Heloísa Dantas, Arianne Mendes e Bruna Rohde, e apoia AEs/AMs em contas enterpr
 | Falar sobre um tema recorrente | [temas/README.md](temas/README.md) e [temas/_apelidos.md](temas/_apelidos.md) |
 | Falar sobre um cliente | [empresas/README.md](empresas/README.md) |
 | Afirmar regra de produto (R&S/ATS) | [temas/_referencia/regras-produto-ats.md](temas/_referencia/regras-produto-ats.md) (citar a origem e a data da linha) |
+| Montar ou restilizar apresentação/deck | [regras/apresentacoes.md](regras/apresentacoes.md) |
 
 ## Agentes
 

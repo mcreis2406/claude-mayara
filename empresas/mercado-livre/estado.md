@@ -6,18 +6,20 @@
 - **Deck ajustado (01/12):** slide "Consolidado de dores" preenchido (tabela dores→oportunidade→
   valor) e indicadores com números do briefing oficial: conversão hoje 1,3–2,4% → proposta
   **3–4,5%** (sem benchmark); eficiência/SLA "a medir"/"a definir". Ver [decisoes.md](decisoes.md).
-  Montei também uma versão no template Gupy (10 slides, cor/tipografia oficiais, sem ícones/fotos/
-  logo — máquina sem Node/Python/LibreOffice): https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit
-  Não renderizei nenhum dos dois pra conferir visualmente — Mayara confere antes do almoço.
+- **Versão Gupy do deck** (cor/tipografia oficiais, refeita seguindo a ordem do deck original após
+  correção da Mayara — ver [regras/apresentacoes.md](../../regras/apresentacoes.md)):
+  https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit
+  Falta o slide detalhado "Principais dores" (4 colunas); não renderizei pra conferir visualmente.
+- **Vídeos finais da POC** (Carol, 16h47: poc-pessoa-candidata-v6.mp4 e poc-recrutadora-v5.mp4),
+  subidos no Drive da Mayara e linkados num slide do deck Gupy — não deu pra embutir tocando no
+  slide porque "qualquer um com o link" foi recusado (parece política do workspace Gupy).
 - **Escopo da tela de check-in — em disputa:** Dedila alinhou com Robson/Irene login separado,
   relatórios e edição de dados; Gabi (Produto) diz que edição de dados custa +1,5 sprint e não cabe
   na POC de **13/01**; Carol + Gabi seguem a versão combinada: sem login separado, sem relatórios,
   sem edição. Helô/Mayara: check-in sem aprovar/reprovar quebra a experiência. Validar com o cliente.
-- **Vídeos da POC:** Carol postou os vídeos finais às 16h47; roteiro do vídeo 1 (candidata) V2
-  enviado pela Mayara pro grupo (14h57); check-in e recrutador aguardam versão final. Edu faz a
-  locução/edição. Etapas que surgiram hoje: ASO antes dos documentos, formulário complementar
-  (compliance, camiseta, banco), carta oferta via WhatsApp após fretado e background check.
-  Dashboard: tela de dados no fim do vídeo do gestor, modelo da planilha "Success" (Dedila).
+- Etapas novas: ASO antes dos documentos, formulário complementar (compliance, camiseta, banco),
+  carta oferta via WhatsApp após fretado e background check. Dashboard: tela de dados no fim do
+  vídeo do gestor, modelo da planilha "Success" (Dedila).
 - **Abertos:** quem valida documentos (IA, mesa Gupy ou Meli); reunião com o Lucas (cliente, piso/
   fretado) pendente; Bond x Botmaker pós-POC; testes entre Natal e Ano-Novo; conversas paralelas.
 
