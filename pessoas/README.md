@@ -18,5 +18,7 @@ Assunto de trabalho apenas — nada pessoal.
 - [carol-fantinel.md](carol-fantinel.md) — Product Manager, Candidatura Inteligente (R&S)
 - [renata-ponte.md](renata-ponte.md) — Coord. de Gente & Gestão
 - [giovanna-silva.md](giovanna-silva.md) — Executiva Inside Sales (AE Hunter Ecossistema)
+- [adilson-souza.md](adilson-souza.md) — Sócio, Head of Relationship Management & Business Development (deal Meli)
+- [pedro-rabe.md](pedro-rabe.md) — Integrações para Clientes (deal Meli)
 
 Pessoa nova que aparece com frequência em 2 dias diferentes ou gera decisão vira perfil novo aqui.
