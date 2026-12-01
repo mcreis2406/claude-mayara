@@ -1,7 +1,7 @@
 # Mercado Livre (Meli) — estado (2026-12-01, radar)
 
-- **01/12:** roteiro final dos 2 vídeos da POC pronto, ver
-  [roteiro-2-videos-poc.md](roteiro-2-videos-poc.md) (+ [revisão](revisao-roteiro-2-videos-poc.md)).
+- **01/12:** roteiro final dos 2 vídeos da POC, com falas reescritas pra soar mais natural, no
+  [Claude Doc](https://claude.ai/artifact/2725SwBNtfjw5uHM6ThX5P) (+ [revisão](revisao-roteiro-2-videos-poc.md)).
   Check-in (time do Robson) segue sem tela pronta — usando o fluxo ideal de referência por ora.
 - **Prazos de 30/11 (Dedila):** feedbacks + roteiro ao Produto até 9h30 de 01/12; treino com a
   Marina 12h. Engenharia criou o repo `meli-fde-backend`.
