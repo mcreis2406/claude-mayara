@@ -1,20 +1,21 @@
-# Mercado Livre (Meli) — estado (2026-12-01, roteiro/vídeos v6)
+# Mercado Livre (Meli) — estado (2026-12-02, pós-reunião com a Kira)
 
-- **02/12:** alinhamento interno 10h30–11h; almoço com a Kira (diretora de recrutamento do Meli).
-- **Deck executivo — versão Gupy** (11 slides, visual/estrutura do deck de referência "Almoço Meli 02 12" — ver [regras/apresentacoes.md](../../regras/apresentacoes.md)): https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit — cronograma Gantt, benchmark Gupy com nomes de clientes (ver [decisoes.md](decisoes.md)). Não renderizei pra conferir.
-- **Indicadores com benchmark real:** conversão meta **1,8–2,5%**, SLA meta **15–17 dias** (6 clientes de logística no Cubo; 1 descartado como referência). Eficiência sem benchmark em nenhum cliente.
-- **Vídeos finais da POC, v6** (Carol: poc-pessoa-candidata-v6.mp4 3:32, poc-recrutadora-v6.mp4 1:42): revisei roteiro × vídeo com minutagem e pontos de intonação, numa tabela só — [Claude Doc, editável](https://claude.ai/artifact/75v2TR5KXL7kgh3HbQZVKd) (cópia em [revisao-minutagem-intonacao-v6.md](revisao-minutagem-intonacao-v6.md)). Achados que precisam de decisão: cena de reagendamento (vídeo 1, ~0:58–1:08) fora do roteiro escrito; documento "recusado" diferente em cada material; placeholders [DATA]/[HORA]/[TELEFONE] ainda sem preencher.
-- **Tela de check-in:** no v6 aparece como tela própria ("Check-in da vaga", filtros Dia/Horário/Situação) — parece ser produto real, não mais só a referência do fluxo ideal. **Confirmar com o time do Robson.**
-- **Escopo do check-in — ainda em disputa:** Dedila quer login separado + relatórios + edição; Gabi (Produto) diz que edição custa +1,5 sprint (POC em 13/01); Carol + Gabi seguem a versão sem login/relatórios/edição. Helô/Mayara: sem aprovar/reprovar quebra a experiência. **Atualização 01/12 17h46:** Robson esclareceu que **não há segundo login** (o "separado" era só ambiente técnico isolado, e ele vai checar se é preciso) — ver [decisoes.md](decisoes.md).
-- **Abertos:** quem valida documentos (IA, mesa Gupy ou Meli); reunião com o Lucas (piso/fretado) pendente; Bond x Botmaker pós-POC; testes entre Natal e Ano-Novo.
+- **02/12 — reunião com a Kira (diretora de recrutamento) virou online** (chuva). Dores validadas (perda no funil: 53 de 150; candidato preenche dados 4–5x; ações manuais) + 4ª dor: rentabilidade/custo. Tempo de processo (7–14 dias) **não** é a maior dor. **Feedback duro:** proposta útil mas "não inovadora", parecida com a ferramenta atual (Amy/MLabs, 3ª tentativa). Ela quer: fretado centralizado em tempo real, priorização/previsibilidade de elegíveis, ASO online (2027), menos garimpo manual.
+- **Próximos passos do cliente:** Kira leva o material ao chefe no 1:1 de **03/12**; decisor técnico é o Felipe (diretor de FPS, argentino), presencial em janeiro. Kira viaja 12/12 e volta 09/01. Gupy manda **2 versões (V1 e V2 incrementada)**. "Piloto" passa a ser **implantação faseada começando por SP**. Time de desenvolvimento segurado até **sexta 05/12**.
+- **Vídeo único (refazer até 03/12):** um vídeo contínuo da criação da vaga ao D1 (atração, seleção, admissão), "agentes Gupy", ASO, BGC, fretado, carta oferta, SuccessFactors, contrato por WhatsApp, dashboard azul/amarelo, cena de futuro. Proposta com 20 cenas e ~3:15; roteiro de cenas postado pela Helô (16h24) — Carol comentando. Marketing (Eduardo Martinelli + Cesar Morais) produz; Produto (Carol, Bruna) grava telas. Português primeiro; espanhol só se sobrar tempo (Dedila).
+- **Dedila pediu à Mayara e à Helô (16h23):** big numbers de melhoria pro vídeo + ganhos de business case; e uma apresentação **sem PoC**, focada nos ganhos. Helô: "temos que fazer um business case com ROI".
+- **Números ainda a validar:** +80% conversão (2,4% → 4,4%), 770–3.900 h/ano no check-in, R$ 9,5–66 mi/ano (deck) vs. ~R$ 40 mi com ~320 mil convocados (ata Kira). Meta "5x" de conversão citada na reunião — conflita com o benchmark de 01/12 (1,8–2,5%). Marketing deve trazer números oficiais.
+- **03/12 — sessão com o Lucas** (operação/piso): Carol e Bruna conduzem, perguntas abertas; incluir Letícia, Renan e operações (1h30); roteirização de fretado a cobrir.
+- **Deck executivo:** slide de abertura "O que queremos mostrar hoje" inserido; vídeos um por slide; Dedila/Adilson validam. Deck Gupy de 01/12: https://docs.google.com/presentation/d/1GVMyvmKJZgv0EG36quOyKPDbyoms1Qx5m6PBl1tAyCQ/edit
+- **Abertos:** como mostrar a conversão "PISA"; conceito "guarda-chuva" de localidade (pool regional, ref. GPA); nomes dos fornecedores de fretado (Merus é o roteirizador); sistema de ASO (SOC ou SAC?); resumo de tempo médio por empresa ainda não lançado; dashboard personalizado não é produto (time de analytics faz).
 
 ## Pessoas do tema
 | Pessoa | Papel | Última conversa |
 |---|---|---|
-| Heloísa Dantas | roteiros, ajustes de check-in e carta oferta | 2026-12-01 |
-| Dedila Costa | liderança do deal, indicadores, escopo de check-in | 2026-12-01 |
-| Carol Fantinel | Produto, vídeos finais da POC | 2026-12-01 |
-| Gabriela Mancini (Gabi) | Produto, capacidade e escopo da POC | 2026-12-01 |
-| Robson Ventura | engenharia da tela de check-in (com Irene Ginani) | 2026-12-01 |
+| Dedila Costa | liderança do deal, pede big numbers e business case | 2026-12-02 |
+| Heloísa Dantas | roteiro de cenas do vídeo único, business case | 2026-12-02 |
+| Adilson Souza | relação com a Kira, trouxe o feedback | 2026-12-02 |
+| Carol Fantinel | Produto, telas e sessão com o Lucas | 2026-12-02 |
+| Eduardo Martinelli | marketing, produz o vídeo único | 2026-12-02 |
 
-> Fonte: [slack] #mercado-livre-prospect e grupo do deal, 01/12; [meeting] 4 atas de 01/12 (roteiro, escopo, material, check-in).
+> Fonte: [meeting] 4 atas de 02/12 (preparação, atualização do deck, retrabalho do vídeo, vídeo único); [slack] #mercado-livre-prospect, grupo do deal (resumo da reunião com a Kira, 15h20) e DM com a Helô, 02/12.

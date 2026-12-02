@@ -1,8 +1,8 @@
-# Estado atual (2026-11-30)
+# Estado atual (2026-12-02)
 
 - **Segundo cérebro:** criado nesta conversa, com Git local + GitHub privado (github.com/mcreis2406/claude-mayara) sincronizados.
-- **Mercado Livre (Meli):** crítico — reunião com cliente em 02/12. Reunião interna de 27/11 já
-  definiu escopo do piloto; faltam decisões do cliente (Bond x Gupy, check-in, data de início).
+- **Mercado Livre (Meli):** crítico — 02/12 Kira achou a proposta pouco inovadora; refazer vídeo único até 03/12 (1:1 dela com o chefe),
+  mandar V1/V2 e business case (pedido da Dedila à Mayara); sessão com o Lucas 03/12; dev segurado até 05/12.
 - **Aura Minerals:** POC encerrada (27/11) e formalizada por e-mail com acessos desativados (30/11); datas da proposta comercial (Caio/Erica) e acesso
   do Ramon seguem "a definir". AS-1373 no Salesforce ainda "Solicitada" — conferir.
 - **Servfaz:** simulação guiada 26/11 ou 30/11; e-mail da Rhayza sem resposta; doc de escopo da

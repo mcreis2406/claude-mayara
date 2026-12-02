@@ -1,5 +1,28 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-02 — Refazer a demo como um vídeo único, contínuo e com IA à frente (supera os 2 vídeos v6 da POC)
+Decidido por: time do deal (Dedila, Adilson, Helô, Mayara, Carol, Bruna, Gabi) após o feedback da Kira.
+Por quê: Kira achou a proposta "necessária, mas não inovadora" e parecida com a ferramenta atual (Amy/MLabs);
+quer algo mais forte para o 1:1 com o chefe em 03/12. O vídeo antigo ficou "transacional e rápido".
+Impacto: 1 vídeo da criação da vaga ao D1 (atração, seleção, admissão), automações chamadas de "agentes Gupy",
+ASO/BGC/fretado/carta oferta/SuccessFactors/contrato por WhatsApp, dashboard azul/amarelo, cena de futuro,
+big numbers na tela. Base = roteiro do 1º vídeo do Edu; cena "Dor do pico" sai; envio de vídeo pelo candidato
+não entra (risco de abandono); pré-entrevista com IA só como futuro. Produto escreve roteiro/telas, marketing
+(Eduardo + Cesar) monta; prazo 03/12; português primeiro.
+> Fonte: [meeting] "POC video rework and Lucas validation" e "single-video script and scene structure", 02/12; [slack] #mercado-livre-prospect 16h07–16h24.
+
+### 2026-12-02 — Mandar 2 versões (V1 e V2) e trocar "piloto" por implantação faseada a partir de SP
+Decidido por: Dedila e Adilson, a partir da conversa com a Kira.
+Por quê: Kira vai escolher o que levar ao chefe; o decisor técnico (Felipe) não se encantaria com a V1.
+Estratégia: mostrar visão de futuro (V2) e depois recortar escopo. Dev segurado até 05/12 esperando sinal dela.
+Também: apresentação para a Kira **sem PoC**, focada nos ganhos (pedido da Dedila).
+> Fonte: [slack] grupo do deal, resumo da reunião online (Dedila, 15h20) e pedido às 16h23.
+
+### 2026-12-02 — Sessão de 03/12 com o Lucas é de Produto (Carol e Bruna conduzem)
+Decidido por: time do deal. Por quê: Produto é dono da solução; validar a experiência sem perguntas
+que induzam resposta; dúvidas técnicas vão por WhatsApp depois.
+> Fonte: [meeting] "Agentic journey client presentation preparation" e "POC video rework", 02/12; [slack] #mercado-livre-prospect 10h47.
+
 ### 2026-12-01 — Check-in usa o mesmo login da plataforma (esclarece a disputa sobre "login separado")
 Decidido por: Robson Ventura (engenharia do check-in), em #mercado-livre-prospect, 17h46.
 Por quê: ele diz que se expressou mal na reunião da manhã — a ideia era um **ambiente técnico

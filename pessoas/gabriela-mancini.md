@@ -4,5 +4,5 @@
 - **Time:** Produto (R&S/Admissão)
 - **Relação com a Mayara:** decide o que cabe no escopo de desenvolvimento da POC do Mercado Livre
 - **Canais em comum:** #mercado-livre-prospect
-- **Sobre o que conversamos agora (2026-12-01):** barrou a edição de dados do candidato na POC de 13/01 (+1,5 sprint de back-end); com a Carol, fechou o check-in sem login separado e sem relatórios; cobra a reunião com o Lucas (cliente) e apontou que a carta oferta diverge do que foi levantado em campo.
+- **Sobre o que conversamos agora (2026-12-02):** no Meli, disse que a apresentação é sobre POC e fluxo TO BE, sem falar de jornada agêntica; ficou de revisar o slide de ROI (redução de custo e conversão explícitas); compartilhou clipe de assinatura de contrato por WhatsApp. Também acionada no #acompanhamento-rfp (14 perguntas de IA pendentes).
 - **Origem:** [chat] reunião interna de 27/11; [slack] #mercado-livre-prospect, 01/12. Criado em 2026-12-01 (2 dias + decisão).
