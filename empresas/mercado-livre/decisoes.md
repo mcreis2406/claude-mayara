@@ -1,5 +1,14 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-01 — Check-in usa o mesmo login da plataforma (esclarece a disputa sobre "login separado")
+Decidido por: Robson Ventura (engenharia do check-in), em #mercado-livre-prospect, 17h46.
+Por quê: ele diz que se expressou mal na reunião da manhã — a ideia era um **ambiente técnico
+separado** (autonomia sem risco de quebrar outros clientes), nunca um segundo login; a jornada tem
+que ser fluida (pré-requisito). Vai puxar o time tech para ver se o ambiente separado é mesmo necessário.
+Impacto: resolve só a parte do **login** da entrada abaixo (Carol e Robson alinhados: login único).
+Relatórios e edição de dados continuam fora da POC conforme Carol/Gabi; aprovar/reprovar no check-in segue aberto.
+> Fonte: [slack] https://gupy.slack.com/archives/C0BLEHMGFS6/p1796157977764249
+
 ### 2026-12-01 — Meta de conversão e SLA ajustadas com benchmark real de clientes Gupy (supera a proposta de 3–4,5% sem benchmark)
 Decidido por: análise do `analista-dados` a pedido da Mayara, pendente ela confirmar.
 Por quê: a proposta anterior (conversão 3–4,5%) era hipótese interna sem benchmark — Mayara pediu
