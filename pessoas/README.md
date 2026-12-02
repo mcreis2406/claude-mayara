@@ -20,11 +20,11 @@ Assunto de trabalho apenas — nada pessoal.
 - [giovanna-silva.md](giovanna-silva.md) — Executiva Inside Sales (AE Hunter Ecossistema)
 - [adilson-souza.md](adilson-souza.md) — Sócio, Head of Relationship Management & Business Development (deal Meli)
 - [pedro-rabe.md](pedro-rabe.md) — Integrações para Clientes (deal Meli)
-- [gabriela-mancini.md](gabriela-mancini.md) — Produto, escopo e capacidade da POC (deal Meli)
+- [gabriela-mancini.md](gabriela-mancini.md) — Diretora de Produto TA (escopo e capacidade da POC Meli)
 - [robson-ventura.md](robson-ventura.md) — Engenharia, tela de check-in (deal Meli)
 - [dedila-costa.md](dedila-costa.md) — Liderança do deal Meli (POC, indicadores, check-in)
 - [bruna-frias.md](bruna-frias.md) — Product Designer, Candidatura Inteligente/Vagas/Analytics (protótipos Meli)
 - [irene-ginani.md](irene-ginani.md) — Tech Manager R&S (check-in da POC Meli)
-- [eduardo-martinelli.md](eduardo-martinelli.md) — Marketing, produção dos vídeos do deal Meli
+- [eduardo-martinelli.md](eduardo-martinelli.md) — Videomaker, produção dos vídeos do deal Meli
 
 Pessoa nova que aparece com frequência em 2 dias diferentes ou gera decisão vira perfil novo aqui.
