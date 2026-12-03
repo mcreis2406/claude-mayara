@@ -1,22 +1,25 @@
-# RFPs — estado (2026-11-30, leitura do dia)
+# RFPs — estado (2026-12-03, leitura do dia)
 
-- Central de RFPs lançada em 16/11/2026: IA sugere respostas, cada time valida direto na Central (não mais em planilha editável).
-- Mayara valida no grupo "Produto", normalmente ao lado de Camila Teles.
-- Volume alto em novembro: Ambev, Randon, Jalles Machado, Irani, Nemak, Starian, entre outras.
-- Incidente pontual (13/11): conectores do Claude caíram e afetaram o Agente de Respostas de RFP; sem impacto recorrente registrado depois.
-- 30/11: Pedro Camara repassou retorno de Segurança da Informação a 4 perguntas de vulnerabilidade
-  (sem patches pendentes; varreduras semanais ou mais; prazos de correção 30/60/90 dias por
-  severidade) e avisou Gabriela Mesquita e Sabrina Marini que uma documentação foi finalizada.
-  Boa fonte para reaproveitar no banco de respostas (link no canal, não copiado aqui).
-- Nada pendente para a Mayara no canal hoje.
+- Central de RFPs (Atlas) desde 16/11/2026: IA sugere respostas, cada time valida direto na Central.
+- Mayara valida no grupo "Produto" e "Arquitetura de soluções", normalmente ao lado de Camila Teles.
+- **03/12 — pendente para a Mayara (lembrete do bot DomDom por DM):**
+  - **Stone:** 8 perguntas de Arquitetura de soluções (entrega era 16/11 — vencida). 15h01.
+  - **Nemak Brasil:** 1 de Arquitetura + 3 de Produto, junto com Camila Teles e Lucas Torres (entrega era 30/11 — vencida). 15h19.
+- **03/12 — RFP com urgência no canal (cliente não identificado):** Rita Alves e Giovanna Silva cobram fechamento hoje
+  (concorrentes já receberam as informações; rodadas de negociação esperam). Pedro Camara: 63 questões pendentes
+  (Arquitetura 24 — Helô, Ari, Lucas, Bruna Rohde; Produto 7; SI 28). Duas perguntas de wi-fi do escritório/hub
+  ficaram sem dono (G&G e Fernanda Barreto disseram que não é deles; Talita Souza e Taina Medeiros acionadas).
+  Mayara não foi marcada nessa.
+- 30/11: retorno de Segurança da Informação a 4 perguntas de vulnerabilidade (sem patches pendentes; varreduras
+  semanais; correção 30/60/90 dias por severidade) — boa fonte para o banco de respostas (link no canal).
 
 ## Pessoas do tema
 | Pessoa | Papel no tema | Última conversa |
 |---|---|---|
-| Pedro Camara | responsável central das RFPs; ponte com SI | 2026-11-30 |
-| Heloísa Dantas | validadora "Produto" | 2026-11-27 |
-| Arianne Mendes | validadora "Produto" | 2026-11-27 |
-| Camila Teles | validadora "Produto" | 2026-11-27 |
-| Lucas Torres | validador Infra/Integração/Autenticação | 2026-11-27 |
+| Pedro Camara | responsável central das RFPs; cobra validadores | 2026-12-03 |
+| Camila Teles | validadora "Produto" (Nemak) | 2026-12-03 |
+| Lucas Torres | Infra/Integração/Autenticação; 2º validador | 2026-12-03 |
+| Heloísa Dantas | validadora "Arquitetura"/"Produto" | 2026-12-03 |
+| Rita Alves | comercial, cobra urgência da RFP de 03/12 | 2026-12-03 |
 
-> Fonte: [slack] #acompanhamento-rfp, leitura 2026-11-30.
+> Fonte: [slack] DMs do bot DomDom 03/12 15h01 e 15h19; #acompanhamento-rfp 03/12 12h06–16h42.

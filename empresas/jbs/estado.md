@@ -1,11 +1,12 @@
-# JBS — estado (2026-11-30, leitura do dia)
+# JBS — estado (2026-12-03, leitura do dia)
 
-- **Conta já é cliente de R&S** e segue em acompanhamento no canal #projeto-jbs (Mariana Saggiorato
-  é quem fala com o cliente). Mayara não apareceu no canal hoje.
+- **Conta já é cliente de R&S** e segue em acompanhamento no canal #projeto-jbs (Mariana Saggiorato fala com o cliente).
 - **30/11 — pendências da conta levantadas pela Mariana:**
   - Renovação: aguardando retorno da Jaque (cliente) via Alex Alves.
   - API de rastreio (melhoria pedida pela JBS e também pelo Boticário): Eduardo Bezerra vai
     estimar o esforço e entregar análise até 07/12; só depois a squad decide se prioriza.
+    **03/12:** Mariana reforçou no #integracao-escuta o pedido de validação (rastrear candidatos de redes
+    sociais, principalmente Instagram, até a entrada na Gupy; integração deles é no GA4). [slack]
   - Dúvidas do cliente sobre a API ainda abertas num doc — Mariana pediu apoio da Carol Fantinel.
   - Templates segmentados por EO: entrega combinada com o cliente para **04/12** (Pedro Rabe
     consultado sobre impeditivos) — ver [decisoes.md](decisoes.md).
@@ -20,7 +21,7 @@
 ## Pessoas do tema
 | Pessoa | Papel | Última conversa |
 |---|---|---|
-| Mariana Saggiorato | acompanha o cliente (renovação, API) | 2026-11-30 |
+| Mariana Saggiorato | acompanha o cliente (renovação, API) | 2026-12-03 |
 | Graziela Hahn | Produto, priorização da API de rastreio | 2026-11-30 |
 | Alex Alves | comercial, renovação | 2026-11-30 |
 | Carol Fantinel | Produto, dúvidas do cliente sobre a API | 2026-11-30 |

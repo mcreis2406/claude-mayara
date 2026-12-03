@@ -1,5 +1,15 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-03 — Ajustes no 1º corte do vídeo único: "idade mínima" sem idade exata; repescagem só em recortes
+Decidido por: Carol Fantinel (Produto), na thread de feedback do Cesar; Gabi Mancini e Bruna Frias aprovaram o corte.
+Por quê: mostrar reprovação por idade ("27 anos") em vídeo pode soar como discriminação; a tela de repescagem
+não vai existir — é um serviço 100% personalizado que roda por trás, então aparece só como componente recortado
+(regra "Longe do fretado" ligada + linha "Convite enviado"), reforçando que a Gupy desenvolve sob medida com os agentes.
+Também pedido: citar os 30 milhões de candidatos no banco Gupy no trecho de impulsionamento. Sugestão (Bruna Frias,
+não confirmada): dizer que o início da jornada (anúncio → página da vaga → formulário ou WhatsApp) fica como hoje.
+Status: aplicação pelo Cesar não confirmada no Slack até 17h.
+> Fonte: [slack] #mercado-livre-prospect, 03/12 09h38–09h50 — https://gupy.slack.com/archives/C0BLEHMGFS6/p1796302026450439?thread_ts=1796294701.229199&cid=C0BLEHMGFS6
+
 ### 2026-12-03 — Sessão de hoje com o Lucas é conduzida pelo time de SE, só até o slide 5 do deck
 Decidido por: Mayara Reis, alinhamento presencial, 03/12.
 Por quê: não registrado (correção verbal da Mayara em cima do plano anterior).

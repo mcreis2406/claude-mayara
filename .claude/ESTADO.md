@@ -1,8 +1,9 @@
-# Estado atual (2026-12-02)
+# Estado atual (2026-12-03)
 
 - **Segundo cérebro:** criado nesta conversa, com Git local + GitHub privado (github.com/mcreis2406/claude-mayara) sincronizados.
-- **Mercado Livre (Meli):** crítico — 02/12 Kira achou a proposta pouco inovadora; refazer vídeo único até 03/12 (1:1 dela com o chefe),
-  mandar V1/V2 e business case (pedido da Dedila à Mayara); sessão com o Lucas 03/12; dev segurado até 05/12.
+- **Mercado Livre (Meli):** crítico — 1º corte do vídeo único aprovado por Produto (03/12), ajustes pedidos, versão final pendente;
+  sessão com o Lucas feita 03/12 15h30 (sem transcrição, resultado não registrado); falta business case/big numbers (Dedila); dev segurado até 05/12.
+- **RFPs vencidas no Atlas pra Mayara:** Stone (8 de Arquitetura) e Nemak (1 Arquitetura + 3 Produto).
 - **Aura Minerals:** POC encerrada (27/11) e formalizada por e-mail com acessos desativados (30/11); datas da proposta comercial (Caio/Erica) e acesso
   do Ramon seguem "a definir". AS-1373 no Salesforce ainda "Solicitada" — conferir.
 - **Servfaz:** simulação guiada 26/11 ou 30/11; e-mail da Rhayza sem resposta; doc de escopo da
