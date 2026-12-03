@@ -2,7 +2,8 @@
 
 - **Segundo cérebro:** criado nesta conversa, com Git local + GitHub privado (github.com/mcreis2406/claude-mayara) sincronizados.
 - **Mercado Livre (Meli):** crítico — 1º corte do vídeo único aprovado por Produto (03/12), ajustes pedidos, versão final pendente;
-  sessão com o Lucas feita 03/12 15h30 (sem transcrição, resultado não registrado); falta business case/big numbers (Dedila); dev segurado até 05/12.
+  sessão com o Lucas 03/12 15h30 registrada via MeetRox: diagnóstico confirmado, sem aprovação de piloto; cliente pede evidência
+  de volume operacional antes de avançar; falta business case/big numbers (Dedila); dev segurado até 05/12.
 - **RFPs vencidas no Atlas pra Mayara:** Stone (8 de Arquitetura) e Nemak (1 Arquitetura + 3 Produto).
 - **Aura Minerals:** POC encerrada (27/11) e formalizada por e-mail com acessos desativados (30/11); datas da proposta comercial (Caio/Erica) e acesso
   do Ramon seguem "a definir". AS-1373 no Salesforce ainda "Solicitada" — conferir.

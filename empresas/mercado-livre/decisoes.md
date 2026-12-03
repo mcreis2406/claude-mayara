@@ -1,5 +1,30 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-03 — "Apresentação Jornada Agêntica" (15h30): diagnóstico confirmado, mas sem aprovação de piloto — cliente pede evidências antes de avançar
+Decidido por: Lucas Alves de Souza (Meli), em reunião com a Gupy (Mayara, Lucas Torres, Dedila, Carol).
+Por quê: ele confirmou que o diagnóstico apresentado batia com as dores já discutidas e que a janela
+de 7–14 dias entre etapas é adequada para o comparecimento (menos de 7 dias não dá tempo do candidato
+se organizar; acima de 14 dias, conversão e presença pioram); mas tratou o vídeo da jornada como
+"primeira versão para discussão e co-construção", não como implementação aprovada.
+Impacto: Samantha Curvelo (Meli) questionou se a base da Gupy tem volume suficiente para vagas
+operacionais (representante, auxiliar de logística) e pediu dados de candidatos ativos por região,
+recorte por escolaridade e canais externos de divulgação antes de confiar na proposta — isso é
+pré-requisito do cliente para avançar. Gabriel Vicente (Meli) levantou segurança/governança de dados
+e isolamento do domínio Meli; Dedila respondeu com certificações genéricas (uptime 99,9%), sem
+arquitetura, controles de acesso ou condições contratuais definidas — ponto em aberto. O SLA de
+validação documental da Gupy (60min) é pior que o do fornecedor atual do Meli (30min contratado,
+até 2.000 validações manuais/dia) — risco a navegar numa próxima rodada. Gupy Studio (personalização,
+apresentado pela Dedila) segue sem prazo, escopo ou SLA definidos. Lucas Alves indicou uma próxima
+conversa com a Kira para discutir como avançar, sem data nem responsável definidos pelo agendamento.
+Atenção: o resumo gerado pelo MeetRox rotulou Dedila Costa e Caroline Fantinel (Carol) como
+participantes "do Mercado Livre" — está errado; ambas são time Gupy, conforme já registrado nos
+perfis da conta (Dedila lidera o deal, Carol é Produto). Corrigido aqui a partir do contexto da
+própria transcrição (Dedila apresenta o Gupy Studio como iniciativa da Gupy; Carol explica a
+plataforma da Gupy em 3ª pessoa).
+> Fonte: [meeting] MeetRox #conversa-12791182, "Reunião On-line Gupy & Méli - Apresentação Jornada
+> Agêntica", 03/12/2026 15h30, resumo gerado por IA, conferido contra os perfis já registrados da
+> conta — https://app.meetrox.ai/715/calls/12791182
+
 ### 2026-12-03 — Ajustes no 1º corte do vídeo único: "idade mínima" sem idade exata; repescagem só em recortes
 Decidido por: Carol Fantinel (Produto), na thread de feedback do Cesar; Gabi Mancini e Bruna Frias aprovaram o corte.
 Por quê: mostrar reprovação por idade ("27 anos") em vídeo pode soar como discriminação; a tela de repescagem
