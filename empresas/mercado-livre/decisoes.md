@@ -1,5 +1,15 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-03 — Sessão de hoje com o Lucas é conduzida pelo time de SE, só até o slide 5 do deck
+Decidido por: Mayara Reis, alinhamento presencial, 03/12.
+Por quê: não registrado (correção verbal da Mayara em cima do plano anterior).
+Impacto: **supera** a entrada "Sessão de 03/12 com o Lucas é de Produto (Carol e Bruna conduzem)"
+(2026-12-02, mais abaixo) — quem conduz é o time de SE (Solutions Architecture), não Carol/Bruna/Produto.
+Escopo do deck pra essa sessão vai só até o slide 5 ("02 · TO BE — O processo TO BE"): capa,
+alinhamento, AS IS (dores e os 4 pontos de custo) e a abertura do TO BE. Não entram os slides de
+business case/ROI (9–15, 18), a segunda leva de AS IS/TO BE (16–21) nem cronograma/combinados (22–23).
+> Fonte: [verbal] Mayara, alinhamento presencial, 2026-12-03.
+
 ### 2026-12-02 — Vídeo único sem recomendação de talentos; atração mostrada só pelo impulsionamento
 Decidido por: Carol Fantinel (Produto), com ok da Dedila ("pode cortar essa parte"), na thread dos vídeos do protótipo.
 Por quê: o protótipo não tem a tela de recomendação de talentos; o Cesar não achou a cena. A atração fica no
@@ -25,7 +35,8 @@ Estratégia: mostrar visão de futuro (V2) e depois recortar escopo. Dev segurad
 Também: apresentação para a Kira **sem PoC**, focada nos ganhos (pedido da Dedila).
 > Fonte: [slack] grupo do deal, resumo da reunião online (Dedila, 15h20) e pedido às 16h23.
 
-### 2026-12-02 — Sessão de 03/12 com o Lucas é de Produto (Carol e Bruna conduzem)
+### ~~2026-12-02 — Sessão de 03/12 com o Lucas é de Produto (Carol e Bruna conduzem)~~
+**Superada em 2026-12-03** — ver entrada no topo (quem conduz é o time de SE, não Produto).
 Decidido por: time do deal. Por quê: Produto é dono da solução; validar a experiência sem perguntas
 que induzam resposta; dúvidas técnicas vão por WhatsApp depois.
 > Fonte: [meeting] "Agentic journey client presentation preparation" e "POC video rework", 02/12; [slack] #mercado-livre-prospect 10h47.
