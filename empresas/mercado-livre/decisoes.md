@@ -1,5 +1,12 @@
 # Mercado Livre (Meli) — decisões (mais nova no topo)
 
+### 2026-12-02 — Vídeo único sem recomendação de talentos; atração mostrada só pelo impulsionamento
+Decidido por: Carol Fantinel (Produto), com ok da Dedila ("pode cortar essa parte"), na thread dos vídeos do protótipo.
+Por quê: o protótipo não tem a tela de recomendação de talentos; o Cesar não achou a cena. A atração fica no
+impulsionamento (vaga chegando no WhatsApp de quem está no banco da Gupy perto do CD). Dedila também pediu que a
+admissão use a jornada via WhatsApp.
+> Fonte: [slack] #mercado-livre-prospect, 02/12 21h07–21h30 — https://gupy.slack.com/archives/C0BLEHMGFS6/p1796256488234569?thread_ts=1796251279.702679&cid=C0BLEHMGFS6
+
 ### 2026-12-02 — Refazer a demo como um vídeo único, contínuo e com IA à frente (supera os 2 vídeos v6 da POC)
 Decidido por: time do deal (Dedila, Adilson, Helô, Mayara, Carol, Bruna, Gabi) após o feedback da Kira.
 Por quê: Kira achou a proposta "necessária, mas não inovadora" e parecida com a ferramenta atual (Amy/MLabs);
